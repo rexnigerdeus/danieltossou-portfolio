@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "title": "Daniel Tossou — Product Designer qui livre",
+    "description": "Product Designer avec 3+ ans à concevoir des produits B2B & B2C en fintech-adjacent, healthtech et télécom — du wireframe à la production, en travaillant directement avec les développeurs.",
+    "keywords": "product designer, designer UI UX, Abidjan, fintech, healthtech, B2B, B2C, Figma, design systems, frontend"
+  },
+  "nav": {
+    "work": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "languageLabel": "EN"
+  },
+  "hero": {
+    "title": "Product Designer qui livre — et comprend le code derrière.",
+    "subtitle": "3+ ans à concevoir des produits B2B & B2C en fintech-adjacent, healthtech et télécom — du wireframe à la production, en travaillant directement avec les développeurs, pas autour d'eux.",
+    "ctaProjects": "Voir les projets",
+    "ctaContact": "Me contacter",
+    "tags": ["Figma", "Design Systems", "Frontend-literate"]
+  },
+  "proof": {
+    "metrics": [
+      { "value": "3+", "label": "ans d'expérience produit" },
+      { "value": "4+", "label": "produits livrés en production" },
+      { "value": "B2B + B2C", "label": "double expertise" },
+      { "value": "FR / EN", "label": "bilingue" }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Sélection de projets",
+    "sectionLead": "Une sélection ciblée — études de cas complètes sur chaque page projet.",
+    "viewCaseStudy": "Voir l'étude de cas",
+    "all": "Tous",
+    "filters": {
+      "all": "Tous",
+      "b2b": "B2B",
+      "b2c": "B2C",
+      "mobile": "Mobile",
+      "web": "Web"
+    },
+    "listTitle": "Tous les projets",
+    "role": "Rôle",
+    "year": "Année",
+    "type": "Type"
+  },
+  "process": {
+    "sectionTitle": "Comment je travaille",
+    "steps": [
+      { "title": "Comprendre", "description": "Discovery, entretiens, retours utilisateurs et contraintes." },
+      { "title": "Cadrer", "description": "Wireframes, flows et hypothèses à tester." },
+      { "title": "Concevoir", "description": "Figma, design system et prototypes fidèles." },
+      { "title": "Itérer", "description": "Critique, tests et ajustement post-launch." }
+    ],
+    "closing": "Je conçois en connaissant les contraintes techniques — mon background développeur signifie moins d'allers-retours avec l'engineering."
+  },
+  "about": {
+    "sectionTitle": "À propos",
+    "bio": "Basé à Abidjan, je conçois des produits digitaux — des apps utilisées quotidiennement par des agents terrain télécom à des plateformes de santé numérique. Mon parcours mêle design, développement et gestion de projet, ce qui me permet de porter un produit du brief à la mise en production sans perdre l'intention en route.",
+    "personal": "Hors produit : exploration 3D et Blender — curiosité et rigueur créative, pas du remplissage.",
+    "downloadResume": "Télécharger le CV"
+  },
+  "contact": {
+    "title": "Construisons un produit que les utilisateurs ont vraiment envie d'utiliser.",
+    "primary": "Me contacter",
+    "secondary": "Télécharger le CV"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "builtWith": "Conçu & développé par Daniel Tossou."
+  },
+  "caseStudy": {
+    "context": "Contexte",
+    "problem": "Le problème",
+    "approach": "Mon approche",
+    "process": "Le process",
+    "decisions": "Décisions clés & compromis",
+    "result": "Résultat",
+    "takeaway": "Ce que j'en retiens",
+    "backToWork": "Retour aux projets",
+    "client": "Client",
+    "role": "Rôle",
+    "duration": "Durée",
+    "type": "Type",
+    "tools": "Outils"
+  },
+  "notFound": {
+    "title": "Projet introuvable",
+    "back": "Retour aux projets"
+  }
+}

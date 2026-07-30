@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "title": "Daniel Tossou — Product Designer who ships",
+    "description": "Product Designer with 3+ years designing B2B & B2C products across fintech-adjacent, healthtech, and telecom — from wireframe to production, working directly with developers.",
+    "keywords": "product designer, UI UX designer, Abidjan, fintech, healthtech, B2B, B2C, Figma, design systems, frontend-literate"
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "languageLabel": "FR"
+  },
+  "hero": {
+    "title": "Product Designer who ships — and understands the code behind it.",
+    "subtitle": "3+ years designing B2B & B2C products across fintech-adjacent, healthtech, and telecom — from wireframe to production, working directly with developers, not around them.",
+    "ctaProjects": "View work",
+    "ctaContact": "Get in touch",
+    "tags": ["Figma", "Design Systems", "Frontend-literate"]
+  },
+  "proof": {
+    "metrics": [
+      { "value": "3+", "label": "years of product experience" },
+      { "value": "4+", "label": "products shipped in production" },
+      { "value": "B2B + B2C", "label": "dual expertise" },
+      { "value": "FR / EN", "label": "fluent" }
+    ]
+  },
+  "projects": {
+    "sectionTitle": "Selected work",
+    "sectionLead": "A focused selection — full case studies on each project page.",
+    "viewCaseStudy": "View case study",
+    "all": "All",
+    "filters": {
+      "all": "All",
+      "b2b": "B2B",
+      "b2c": "B2C",
+      "mobile": "Mobile",
+      "web": "Web"
+    },
+    "listTitle": "All projects",
+    "role": "Role",
+    "year": "Year",
+    "type": "Type"
+  },
+  "process": {
+    "sectionTitle": "How I work",
+    "steps": [
+      { "title": "Understand", "description": "Discovery, interviews, user feedback, and constraints." },
+      { "title": "Frame", "description": "Wireframes, flows, and hypotheses to test." },
+      { "title": "Design", "description": "Figma, design system, and faithful prototypes." },
+      { "title": "Iterate", "description": "Critique, testing, and post-launch adjustment." }
+    ],
+    "closing": "I design knowing the technical constraints — my developer background means fewer round-trips with engineering."
+  },
+  "about": {
+    "sectionTitle": "About",
+    "bio": "Based in Abidjan, I design digital products — from apps used daily by telecom field agents to digital health platforms. My path blends design, development, and project management, so I can carry a product from brief to production without losing the intention along the way.",
+    "personal": "Outside of product: exploring 3D and Blender — curiosity and creative rigor, not filler.",
+    "downloadResume": "Download résumé"
+  },
+  "contact": {
+    "title": "Let's build something users actually want to use.",
+    "primary": "Get in touch",
+    "secondary": "Download résumé"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Designed & built by Daniel Tossou."
+  },
+  "caseStudy": {
+    "context": "Context",
+    "problem": "The problem",
+    "approach": "My approach",
+    "process": "The process",
+    "decisions": "Key decisions & trade-offs",
+    "result": "Result",
+    "takeaway": "What I took away",
+    "backToWork": "Back to work",
+    "client": "Client",
+    "role": "Role",
+    "duration": "Duration",
+    "type": "Type",
+    "tools": "Tools"
+  },
+  "notFound": {
+    "title": "Project not found",
+    "back": "Back to work"
+  }
+}
