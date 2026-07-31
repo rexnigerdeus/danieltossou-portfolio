@@ -11,7 +11,8 @@
     "languageLabel": "EN"
   },
   "hero": {
-    "title": "Product Designer qui livre — et comprend le code derrière.",
+    "location": "Abidjan, Côte d'Ivoire",
+    "title": "Product Designer qui livre — et comprend le <highlight>code derrière.</highlight>",
     "subtitle": "3+ ans à concevoir des produits B2B & B2C en fintech-adjacent, healthtech et télécom — du wireframe à la production, en travaillant directement avec les développeurs, pas autour d'eux.",
     "ctaProjects": "Voir les projets",
     "ctaContact": "Me contacter",
@@ -61,7 +62,8 @@
   "contact": {
     "title": "Construisons un produit que les utilisateurs ont vraiment envie d'utiliser.",
     "primary": "Me contacter",
-    "secondary": "Télécharger le CV"
+    "secondary": "Télécharger le CV",
+    "portfolioUi": "Télécharger le portfolio UI"
   },
   "footer": {
     "rights": "Tous droits réservés.",

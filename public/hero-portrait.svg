@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#26211C"/>
+      <stop offset="100%" stop-color="#171411"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="400" cy="380" r="120" fill="#3B6EF5" opacity="0.25"/>
+  <text x="400" y="620" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="600" fill="#8A8378" text-anchor="middle">Daniel Tossou</text>
+  <text x="400" y="668" font-family="'Inter', sans-serif" font-size="20" font-weight="400" fill="#8A8378" text-anchor="middle">Replace with your photo</text>
+  <text x="400" y="700" font-family="'Inter', sans-serif" font-size="16" font-weight="400" fill="#8A8378" text-anchor="middle">/public/hero-portrait.jpg</text>
+</svg>

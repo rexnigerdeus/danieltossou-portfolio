@@ -1,32 +1,66 @@
-# Gladux — Case study (English)
-
-> Placeholder. Replace with the real content following the structure in
-> `portfolio-structure-daniel-tossou.md` section 5. We'll fill this together.
+# Insight HQ — Case study (English)
 
 ## Context
 
-_TODO: 2–3 sentences on the product, who uses it, initial state._
+Insight HQ is a research and marketing intelligence company working with
+major consumer brands — including Amstel and Heineken — across African
+markets. They track product penetration, distribution, and sales
+performance for their clients, and advise on strategies to grow into new
+markets or defend existing ones. Following a company rebrand, I worked on
+modernizing Insight HQ's marketing platform to match their new branding
+and current design standards.
 
 ## The problem
 
-_TODO: what wasn't working — user or business pain, with numbers if available._
+The existing platform — a web dashboard used internally, paired with a
+mobile app for field agents — was visually outdated and no longer aligned
+with the company's new brand identity. Beyond the visual gap, the
+underlying workflow was complex: data moved through multiple roles before
+becoming a decision-ready insight, and the interfaces needed to make that
+multi-step verification process clear rather than confusing.
 
 ## My approach
 
-_TODO: how you framed the problem before designing. Research, constraints, hypotheses._
+Rather than treating this as a visual refresh alone, I designed around
+the actual data pipeline: field agents collect data on the ground, a
+second role verifies it by phone, and a third role reconciles any
+discrepancies between the two before the data is analyzed. Each interface
+needed to support its role in that chain clearly, on both mobile and web.
 
 ## The process
 
-_TODO: wireframes → iterations → design system → prototype. Add visuals below._
+- **Mobile app (field agents):** redesigned to speed up on-site data
+  collection — logging products acquired, sold, remaining, and pending
+  delivery, capturing customer satisfaction, and registering new outlets
+  and points of sale that distribute client products.
+- **Web dashboard (internal roles):** redesigned so verification staff
+  could confirm field data by phone against what was submitted, and so a
+  separate role could clearly see where the two data sources matched or
+  diverged.
+- **Analysis view:** a broader view of how data was distributed across
+  outlets — which stores needed attention, which needed re-engagement,
+  and which new outlets had just been onboarded.
 
 ## Key decisions & trade-offs
 
-_TODO: 1–2 non-obvious design decisions and why you made them._
+- **Surfacing correspondence and discrepancy explicitly** — rather than
+  showing two raw data entries side by side, the interface was designed
+  to highlight where field and phone data agreed or conflicted, so
+  discrepancies could be caught and resolved quickly instead of getting
+  lost in the data.
+- **Treating outlet registration as a growth surface, not just data
+  entry** — the mobile flow for registering new points of sale was
+  designed to support the business goal of expanding Insight HQ's
+  clients into new markets, not just recording what already existed.
 
 ## Result
 
-_TODO: measurable impact if possible, otherwise honest qualitative result._
+The redesign made data collection faster and easier for field agents,
+and gave the web side a clearer, better-organized view of the data —
+making it easier to read, analyze in detail, and act on, thanks to
+interfaces that made correspondence and discrepancy between data sources
+immediately visible.
 
 ## What I took away
 
-_TODO: 2–3 honest sentences — a lesson, what you'd do differently today._
+This project pushed me to design for a workflow rather than a single user — three different roles depending on the same data at different stages meant the real design challenge wasn't any one screen, it was making sure trust in the data carried through the whole chain.

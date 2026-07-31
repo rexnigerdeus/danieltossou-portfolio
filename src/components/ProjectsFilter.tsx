@@ -20,7 +20,7 @@ export function ProjectsFilter({ types }: { types: ProjectType[] }) {
           aria-pressed={active === f}
           className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
             active === f
-              ? "border-accent-blue bg-accent-blue/10 text-accent-blue"
+              ? "border-accent-yellow bg-accent-yellow/10 text-accent-yellow"
               : "border-border text-text-secondary hover:border-text-secondary"
           }`}
         >

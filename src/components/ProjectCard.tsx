@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import type { ProjectMeta } from "@/lib/projects";
 
@@ -36,7 +37,7 @@ export function ProjectCard({ project }: { project: ProjectMeta }) {
           ))}
         </div>
 
-        <p className="text-sm font-medium text-accent-blue group-hover:underline">
+        <p className="text-sm font-semibold text-accent-yellow group-hover:underline">
           {t("viewCaseStudy")} →
         </p>
       </div>
@@ -45,12 +46,18 @@ export function ProjectCard({ project }: { project: ProjectMeta }) {
 }
 
 function ProjectCover({ project }: { project: ProjectMeta }) {
-  // Placeholder visual — gradient block with project initials.
-  // Replace with <Image src={project.cover} /> when assets exist.
   const initials = project.title.slice(0, 2).toUpperCase();
   return (
-    <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-bg-secondary to-bg-primary">
-      <span className="font-display text-5xl font-bold text-accent-blue/40">
+    <div className="relative h-full w-full bg-gradient-to-br from-bg-secondary to-bg-primary">
+      <Image
+        src={project.cover}
+        alt={`${project.title} — cover`}
+        fill
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        className="object-cover"
+      />
+      {/* Fallback initials layer — hidden once the image loads */}
+      <span className="pointer-events-none absolute inset-0 flex items-center justify-center font-display text-5xl font-bold text-accent-yellow/40">
         {initials}
       </span>
     </div>

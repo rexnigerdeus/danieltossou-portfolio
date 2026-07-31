@@ -95,11 +95,14 @@ npm run typecheck
 
 ## TODO
 
+- [ ] Replace placeholder `public/hero-portrait.svg` with your real portrait as
+      `public/hero-portrait.jpg` (then update `src` in `src/app/[locale]/page.tsx`)
 - [ ] Replace placeholder cover SVGs with real project mockups
 - [ ] Replace placeholder `public/resume.pdf` with the real résumé
 - [ ] Wire `ProjectsFilter` to actually filter the list (client-side)
-- [ ] Fill in the three case studies (`gladux`, `mtn-cote-divoire`, `hygie-haccp`)
+- [ ] Fill in the three case studies (`insight-hq`, `dozzo`, `hygie-haccp`)
 - [ ] Update `metadataBase` / `baseUrl` once the final domain is known
+      (currently `https://danieltossou-portfolio.vercel.app`)
 
 ## Deploy to Vercel
 

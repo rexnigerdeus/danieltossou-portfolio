@@ -41,7 +41,7 @@ export async function generateMetadata({
     title: t("title"),
     description: t("description"),
     keywords: t("keywords"),
-    metadataBase: new URL("https://danieltossou.com"),
+    metadataBase: new URL("https://danieltossou-portfolio.vercel.app"),
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -52,10 +52,18 @@ export async function generateMetadata({
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: `https://danieltossou.com/${locale}`,
+      url: `https://danieltossou-portfolio.vercel.app/${locale}`,
       siteName: "Daniel Tossou — Product Designer",
       locale: locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
+      images: [
+        {
+          url: "/og-image.svg",
+          width: 1200,
+          height: 630,
+          alt: "Daniel Tossou — Product Designer",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",

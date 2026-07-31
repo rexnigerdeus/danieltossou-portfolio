@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getProject, projects } from "@/lib/projects";
@@ -42,18 +43,43 @@ export default async function CaseStudyPage({
             <Meta label={t("client")} value={project.client} />
             <Meta label={t("role")} value={project.role} />
             <Meta label={t("type")} value={project.type.join(", ")} />
-            <Meta label={t("tools")} value="Figma" />
+            <Meta label={t("tools")} value={project.tools} />
           </dl>
         </header>
 
-        {/* Cover placeholder */}
-        <div className="mb-16 aspect-[16/9] w-full overflow-hidden rounded-lg bg-gradient-to-br from-bg-secondary to-bg-primary">
-          <div className="flex h-full w-full items-center justify-center">
-            <span className="font-display text-6xl font-bold text-accent-blue/40">
-              {project.title.slice(0, 2).toUpperCase()}
-            </span>
+        {/* Cover — links to external project file (e.g. Figma) if coverLink is set */}
+        {project.coverLink ? (
+          <a
+            href={project.coverLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open ${project.title} in Figma`}
+            className="group/cover mb-16 block aspect-[16/9] w-full overflow-hidden rounded-lg border border-border bg-bg-secondary transition-opacity duration-300 hover:opacity-95"
+          >
+            <div className="relative h-full w-full">
+              <Image
+                src={project.cover}
+                alt={`${project.title} — cover`}
+                fill
+                sizes="(max-width: 768px) 100vw, 768px"
+                className="object-cover"
+              />
+              <span className="absolute bottom-4 right-4 rounded-full bg-bg-primary/80 px-3 py-1.5 text-xs font-medium text-text-primary opacity-0 backdrop-blur transition-opacity duration-300 group-hover/cover:opacity-100">
+                Open Figma file ↗
+              </span>
+            </div>
+          </a>
+        ) : (
+          <div className="relative mb-16 aspect-[16/9] w-full overflow-hidden rounded-lg border border-border bg-bg-secondary">
+            <Image
+              src={project.cover}
+              alt={`${project.title} — cover`}
+              fill
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="object-cover"
+            />
           </div>
-        </div>
+        )}
 
         {/* MDX body — empty case studies show a placeholder scaffold */}
         {MDXContent ? (

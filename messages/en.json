@@ -11,7 +11,8 @@
     "languageLabel": "FR"
   },
   "hero": {
-    "title": "Product Designer who ships — and understands the code behind it.",
+    "location": "Abidjan, Côte d'Ivoire",
+    "title": "Product Designer who ships — and understands the <highlight>code behind it.</highlight>",
     "subtitle": "3+ years designing B2B & B2C products across fintech-adjacent, healthtech, and telecom — from wireframe to production, working directly with developers, not around them.",
     "ctaProjects": "View work",
     "ctaContact": "Get in touch",
@@ -56,12 +57,13 @@
     "sectionTitle": "About",
     "bio": "Based in Abidjan, I design digital products — from apps used daily by telecom field agents to digital health platforms. My path blends design, development, and project management, so I can carry a product from brief to production without losing the intention along the way.",
     "personal": "Outside of product: exploring 3D and Blender — curiosity and creative rigor, not filler.",
-    "downloadResume": "Download résumé"
+    "downloadResume": "Download resume"
   },
   "contact": {
     "title": "Let's build something users actually want to use.",
     "primary": "Get in touch",
-    "secondary": "Download résumé"
+    "secondary": "Download resume",
+    "portfolioUi": "Download portfolio UI"
   },
   "footer": {
     "rights": "All rights reserved.",

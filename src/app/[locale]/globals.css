@@ -11,22 +11,22 @@ html {
 }
 
 body {
-  background-color: #0b0f19;
-  color: #f4f6fb;
+  background-color: #171411;
+  color: #f4f2ec;
   min-height: 100vh;
 }
 
-/* Subtle focus ring for accessibility */
+/* Subtle focus ring for accessibility — yellow accent (ref style) */
 :focus-visible {
-  outline: 2px solid #3b6ef5;
+  outline: 2px solid #fdf150;
   outline-offset: 2px;
   border-radius: 4px;
 }
 
 /* Selection */
 ::selection {
-  background-color: rgba(59, 110, 245, 0.3);
-  color: #f4f6fb;
+  background-color: rgba(253, 241, 80, 0.35);
+  color: #f4f2ec;
 }
 
 /* Reusable container */
@@ -56,16 +56,16 @@ body {
     @apply font-display text-4xl font-bold md:text-5xl;
   }
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-medium transition-colors duration-200;
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-all duration-300;
   }
   .btn-primary {
-    @apply btn bg-accent-blue text-white hover:bg-accent-blue/90;
+    @apply btn bg-accent-yellow text-bg-primary hover:bg-accent-yellow-soft;
   }
   .btn-secondary {
-    @apply btn border border-border bg-transparent text-text-primary hover:border-text-secondary;
+    @apply btn border border-borderStrong bg-transparent text-text-primary hover:border-text-secondary;
   }
   .card {
-    @apply rounded-lg border border-border bg-bg-secondary p-6 transition-colors duration-200 hover:border-text-secondary/40;
+    @apply rounded-2xl border border-border bg-bg-secondary p-6 transition-all duration-300 hover:border-borderStrong hover:-translate-y-1;
   }
 }
 
@@ -89,13 +89,13 @@ body {
   @apply mb-5 list-decimal space-y-2 pl-5;
 }
 .prose-case-study blockquote {
-  @apply my-6 border-l-2 border-accent-blue pl-4 text-text-primary;
+  @apply my-6 border-l-2 border-accent-yellow pl-4 text-text-primary;
 }
 .prose-case-study code {
-  @apply rounded bg-bg-secondary px-1.5 py-0.5 text-sm text-accent-amber;
+  @apply rounded bg-bg-secondary px-1.5 py-0.5 text-sm text-accent-yellow;
 }
 .prose-case-study a {
-  @apply text-accent-blue underline underline-offset-2;
+  @apply text-accent-yellow underline underline-offset-2;
 }
 .prose-case-study img {
   @apply my-8 rounded-lg border border-border;

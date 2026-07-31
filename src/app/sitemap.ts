@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { projects } from "@/lib/projects";
 
-const baseUrl = "https://danieltossou.com";
+const baseUrl = "https://danieltossou-portfolio.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

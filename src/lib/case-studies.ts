@@ -3,18 +3,18 @@
 // here once and reference them by key from the case-study page.
 // Add a new project: import its MDX files and add entries below.
 
-import * as gladuxEn from "@/content/projects/gladux.en.mdx";
-import * as gladuxFr from "@/content/projects/gladux.fr.mdx";
-import * as mtnEn from "@/content/projects/mtn-cote-divoire.en.mdx";
-import * as mtnFr from "@/content/projects/mtn-cote-divoire.fr.mdx";
+import * as insightHqEn from "@/content/projects/insight-hq.en.mdx";
+import * as insightHqFr from "@/content/projects/insight-hq.fr.mdx";
+import * as dozzoEn from "@/content/projects/dozzo.en.mdx";
+import * as dozzoFr from "@/content/projects/dozzo.fr.mdx";
 import * as hygieEn from "@/content/projects/hygie-haccp.en.mdx";
 import * as hygieFr from "@/content/projects/hygie-haccp.fr.mdx";
 
 type MdxModule = { default: React.ComponentType };
 
 export const caseStudies: Record<string, Record<string, MdxModule>> = {
-  gladux: { en: gladuxEn, fr: gladuxFr },
-  "mtn-cote-divoire": { en: mtnEn, fr: mtnFr },
+  "insight-hq": { en: insightHqEn, fr: insightHqFr },
+  dozzo: { en: dozzoEn, fr: dozzoFr },
   "hygie-haccp": { en: hygieEn, fr: hygieFr },
 };
 
